@@ -1,0 +1,13 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "src/asset/fonts/quicksand.ttf",
+      "sha1": "17fb514f853cfeb7176a384fa29358e9c4b76c39"
+    },
+    {
+      "path": "src/asset/fonts/quicksand-bold.ttf",
+      "sha1": "931cde819d5c3057923620f72ba8a5cdf53a6ba1"
+    }
+  ]
+}

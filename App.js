@@ -4,10 +4,10 @@ import SplashScreen from './src/screens/SplashScreen';
 import {createNativeStackNavigator} from '@react-navigation/native-stack';
 import {NavigationContainer} from '@react-navigation/native';
 import HomeScreen from './src/screens/HomeScreen';
-import AddEditNote from './src/screens/AddEditNote';
+import AddNote from './src/screens/AddNote.js';
 
 import Reminder from './src/screens/Reminder.js';
-import Card from './src/screens/Card.js';
+
 import {Provider} from 'react-redux';
 import store from './src/redux/Store.js';
 import VariableCounterScreen from './src/screens/VariableCounterScreen.js';
@@ -25,7 +25,7 @@ function App() {
 
           <Stack.Screen name="Home" component={HomeScreen} />
 
-          <Stack.Screen name="AddNote" component={AddEditNote} />
+          <Stack.Screen name="AddNote" component={AddNote} />
           <Stack.Screen name="Remind" component={Reminder} />
 
           <Stack.Screen name="Counter" component={VariableCounterScreen} />

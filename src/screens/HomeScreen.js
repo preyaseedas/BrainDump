@@ -165,6 +165,7 @@ export default function HomeScreen() {
     if (json.error === false && json.result !== null) {
       dispatch(setCategories(json.result));
       //setCategories(json.result);
+        
     } else {
       console.error(json.message);
     }
@@ -201,7 +202,7 @@ export default function HomeScreen() {
   /**
    * method to create the note in a specific category
    */
-  const getNoteByCategories = async selectedCatId => {
+  cons gtetNoteByCategories = async selectedCatId => {
     let body = {
       categoryIds: selectedCatId, //SelectedItem itself is an array like [ 2, 3 , 56], so don't need to wrap inside []
     };

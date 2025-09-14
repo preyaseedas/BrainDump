@@ -66,6 +66,7 @@ export const sty = StyleSheet.create({
     fontSize: 18,
     marginBottom: 4,
     fontWeight: 'bold',
+    //fontFamily: 'quicksand-bold',
   },
   description: {
     fontSize: 14,
