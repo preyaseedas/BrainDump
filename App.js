@@ -21,7 +21,7 @@ function App() {
     <Provider store={store}>
       <NavigationContainer>
         <Stack.Navigator screenOptions={{headerShown: false}}>
-          {/** <Stack.Screen name="Splash" component={SplashScreen} />*/}
+           <Stack.Screen name="Splash" component={SplashScreen} />
 
           <Stack.Screen name="Home" component={HomeScreen} />
 

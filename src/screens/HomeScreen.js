@@ -202,7 +202,7 @@ export default function HomeScreen() {
   /**
    * method to create the note in a specific category
    */
-  cons gtetNoteByCategories = async selectedCatId => {
+  const gtetNoteByCategories = async selectedCatId => {
     let body = {
       categoryIds: selectedCatId, //SelectedItem itself is an array like [ 2, 3 , 56], so don't need to wrap inside []
     };
